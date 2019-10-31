@@ -1,0 +1,1 @@
+Per realizzare l'esercizio 1 consegnatoci dal prof. Palitto abbiamo, innanzitutto,modificato il file _SendUserInputToServer.java_ inserendo un _System.out.println_ che chiede di inserire l'username di colui che vuole accedere alla chat UDP. Dopodichè nel ciclo do ho modificato il codice inserendo una _System.out.println_ 
