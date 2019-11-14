@@ -14,3 +14,6 @@ Dopodichè ho aggiunto un ciclo _**for**_ che permette di mandare, a ogni client
         }
 
 Nel caso in cui lo stesso client invia un nuovo messaggio e la **_LinkedList_** contiene già 10 messaggi, viene **_eliminato_** il _primo_ inviato e viene **_inserito_** _l'ultimo_ inserito.
+
+***
+
