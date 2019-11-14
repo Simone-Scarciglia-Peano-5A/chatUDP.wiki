@@ -9,8 +9,8 @@ Per fare in modo che si visualizzino gli ultimi 10 messaggi inviati dai vari ute
 Dopodichè ho aggiunto un ciclo _**for**_ che permette di mandare, a ogni client nuovo che si immette nella chat, un pacchetto _**datagramPacket**_ che ho chiamato _answer_:
 
         for(int i = 0; i > linkedList.size(); i++){
-                        answer = new DatagramPacket(linkedList.get(i).getBytes(), linkedList.get(i).getBytes().length, client.addr, client.port);
-                        socket.send(answer);
+                    answer = new DatagramPacket(linkedList.get(i).getBytes(), linkedList.get(i).getBytes().length, client.addr, client.port);
+                    socket.send(answer);
         }
 
 Nel caso in cui lo stesso client invia un nuovo messaggio e la **_LinkedList_** contiene già 10 messaggi, viene **_eliminato_** il _primo_ inviato e viene **_inserito_** _l'ultimo_ inserito.
