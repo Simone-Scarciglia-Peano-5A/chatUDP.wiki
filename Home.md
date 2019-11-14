@@ -4,4 +4,8 @@ Per realizzare l'esercizio 1 consegnatoci dal prof. Palitto ho, innanzitutto, mo
 # MODIFICHE EFFETTUATE ESERCIZIO 2
 
 # MODIFICHE EFFETTUATE ESERCIZIO 3
-Per realizzare l'esercizio 3 consegnatoci dal prof. Palitto ho 
+Per realizzare l'esercizio 3 consegnatoci dal prof. Palitto ho creato una _linkedList_ che salva gli ultimi **10 messaggi** inviati dai vari utenti della chat al server. Dopodichè ho aggiunto un ciclo _**for**_ che permette di mandare, a ogni client nuovo che si immette nella chat, un pacchetto _**datagramPacket**_ che ho chiamato _answer_.
+for(int i = 0; i > linkedList.size(); i++){
+    answer = new DatagramPacket(linkedList.get(i).getBytes(), linkedList.get(i).getBytes().length, client.addr, client.port);
+    socket.send(answer);    
+}
