@@ -22,10 +22,10 @@ La classe _ServerUDPEcho_, molto semplicemente, avvia la connessione del **Serve
 
 Infine la classe _UDPEcho_ permette di **ricevere** ed **inviare** i messaggi tramite un _DatagramSocket_ e un _DatagramPacket_.
 # _**MODIFICHE EFFETTUATE PER L' ESERCIZIO**_
-Per realizzare l'esercizio consegnatoci dal prof. Palitto ho, innanzitutto, modificato il file _**SendUserInputToServer.java**_ inserendo un _**System.out.println()**_ che chiede di inserire l'username di colui che vuole accedere alla chat UDP. Dopodichè nel ciclo _do_ ho modificato il codice inserendo una _**System.out.println()**_ dove chiedo l'username. Una volta che l'utente inserisce l'username lo salvo in una variabile con il comando **_Scanner_**. Infine faccio scrivere all'utente il messaggio da tastiera e attraverso una **_System.out.println()_** visualizzo l'username dell'utente affiancato dal messaggio precedentemente scritto.
+Per realizzare l'esercizio consegnatoci dal prof. Palitto ho, innanzitutto, modificato, nel Client, la classe _**SendUserInputToServer.java**_ inserendo un _**System.out.println()**_ che chiede di inserire l'username di colui che vuole accedere alla chat UDP. Dopodichè nel ciclo _do_ ho modificato il codice inserendo una _**System.out.println()**_ dove chiedo l'username. Una volta che l'utente inserisce l'username lo salvo in una variabile con il comando **_Scanner_**. Infine faccio scrivere all'utente il messaggio da tastiera e attraverso una **_System.out.println()_** visualizzo l'username dell'utente affiancato dal messaggio precedentemente scritto.
 
 
-Per fare in modo che si visualizzino gli ultimi 10 messaggi inviati dai vari utenti in una chat, ho creato una _linkedList_ che li salva:
+Per fare in modo che si visualizzino gli ultimi **10** **messaggi** inviati dai vari utenti in una chat, ho creato una _linkedList_ che li _salva_:
 
 `LinkedList<String> linkedList = new LinkedList<String>();`
 
@@ -36,4 +36,4 @@ Dopodichè ho aggiunto un ciclo _**for**_ che permette di mandare, a ogni client
                 socket.send(answer);
         }
 
-Nel caso in cui lo stesso client invia un nuovo messaggio e la **_LinkedList_** contiene già 10 messaggi, viene **_eliminato_** il _primo_ inviato e viene **_inserito_** _l'ultimo_ inserito.
+Nel caso in cui lo stesso client invia un nuovo messaggio e la **_LinkedList_** contiene _già_ 10 messaggi, viene **_eliminato_** il _primo_ inviato e viene **_inserito_** _l'ultimo_ inserito.
