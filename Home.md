@@ -1,7 +1,6 @@
 # _**FUNZIONAMENTO ESERCIZIO**_
 L'esercizio è molto semplicemente una chat tra client e server.
 
-
 # _**FUNZIONAMENTO LATO CLIENT**_
 Nel lato _Client_ abbiamo 3 classi:
 * _ChatUDPClient_, 
@@ -15,7 +14,13 @@ La classe _ReceiveFromServerAndPrint_ crea un **DatagramSocket** che ha la funzi
 Infine la classe _SendUserInputToServer_, serve per _leggere_ il messaggio che l'utente vuole inviare. Costruisce un **DatagramPacket**, specifica la _**porta**_ e l'**_indirizzo_** del _Server_ e viene salvato in un **Buffer**. Infine invia il pacchetto completo al _Server_.
 
 # _**FUNZIONAMENTO LATO SERVER**_
+Nel lato _Server_ abbiamo 2 classi:
+* _ServerUDPEcho_;
+* _UDPEcho_;
 
+La classe _ServerUDPEcho_
+
+Infine la classe _UDPEcho_
 # _**MODIFICHE EFFETTUATE PER L' ESERCIZIO**_
 Per realizzare l'esercizio consegnatoci dal prof. Palitto ho, innanzitutto, modificato il file _**SendUserInputToServer.java**_ inserendo un _**System.out.println()**_ che chiede di inserire l'username di colui che vuole accedere alla chat UDP. Dopodichè nel ciclo _do_ ho modificato il codice inserendo una _**System.out.println()**_ dove chiedo l'username. Una volta che l'utente inserisce l'username lo salvo in una variabile con il comando **_Scanner_**. Infine faccio scrivere all'utente il messaggio da tastiera e attraverso una **_System.out.println()_** visualizzo l'username dell'utente affiancato dal messaggio precedentemente scritto.
 
