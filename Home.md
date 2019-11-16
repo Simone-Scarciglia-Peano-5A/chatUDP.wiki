@@ -22,9 +22,11 @@ La classe _ServerUDPEcho_, molto semplicemente, avvia la connessione del **Serve
 
 Infine la classe _UDPEcho_ permette di **ricevere** ed **inviare** i messaggi tramite un _DatagramSocket_ e un _DatagramPacket_.
 # _**MODIFICHE EFFETTUATE PER L' ESERCIZIO**_
-Per realizzare l'esercizio consegnatoci dal prof. Palitto ho, innanzitutto, modificato, nel Client, la classe _**SendUserInputToServer.java**_ inserendo un _**System.out.println()**_ che chiede di inserire l'username di colui che vuole accedere alla chat UDP. Dopodichè nel ciclo _do_ ho modificato il codice inserendo una _**System.out.println()**_ dove chiedo l'username. Una volta che l'utente inserisce l'username lo salvo in una variabile con il comando **_Scanner_**. Infine faccio scrivere all'utente il messaggio da tastiera e attraverso una **_System.out.println()_** visualizzo l'username dell'utente affiancato dal messaggio precedentemente scritto.
+Per realizzare l'esercizio consegnatoci dal prof. Palitto ho, innanzitutto, modificato, nel Client, la classe _**SendUserInputToServer.java**_ inserendo un _**System.out.println()**_ che chiede di inserire l'username di colui che vuole accedere alla chat UDP. Dopodichè nel ciclo _do_ ho modificato il codice inserendo una _**System.out.println()**_ dove chiedo l'username. Una volta che l'utente inserisce l'username lo salvo in una variabile con il comando **_Scanner_**. Infine faccio scrivere all'utente il messaggio da tastiera e attraverso un codice visualizzo l'username dell'utente affiancato dal messaggio precedentemente scritto.
 
 `messaggio = username + ": " + tastiera.nextLine();`
+
+Qui sopra vi è la riga di codice che serve a visualizzare su schermo il messaggio scritto, dove _tastiera.nextLine()_ è il messaggio che l'utente scrive da tastiera.
 
 Per fare in modo che si visualizzino gli ultimi **10** **messaggi** inviati dai vari utenti in una chat, ho creato una _linkedList_ che li _salva_:
 
