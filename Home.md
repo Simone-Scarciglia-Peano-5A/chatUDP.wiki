@@ -18,9 +18,9 @@ Nel lato _Server_ abbiamo 2 classi:
 * _ServerUDPEcho_;
 * _UDPEcho_;
 
-La classe _ServerUDPEcho_
+La classe _ServerUDPEcho_, molto semplicemente, avvia la connessione del **Server** (definendo un _indirizzo_ _IP_) e, non appena riceve un messaggio da un qualsiasi utente (_Client_), lo **ristampa** e lo manda in _broadcast_ a **tutti** gli utenti connessi a quel server.
 
-Infine la classe _UDPEcho_
+Infine la classe _UDPEcho_ permette di **ricevere** ed **inviare** i messaggi tramite un _DatagramSocket_ e un _DatagramPacket_.
 # _**MODIFICHE EFFETTUATE PER L' ESERCIZIO**_
 Per realizzare l'esercizio consegnatoci dal prof. Palitto ho, innanzitutto, modificato il file _**SendUserInputToServer.java**_ inserendo un _**System.out.println()**_ che chiede di inserire l'username di colui che vuole accedere alla chat UDP. Dopodichè nel ciclo _do_ ho modificato il codice inserendo una _**System.out.println()**_ dove chiedo l'username. Una volta che l'utente inserisce l'username lo salvo in una variabile con il comando **_Scanner_**. Infine faccio scrivere all'utente il messaggio da tastiera e attraverso una **_System.out.println()_** visualizzo l'username dell'utente affiancato dal messaggio precedentemente scritto.
 
