@@ -1,11 +1,11 @@
 # _**FUNZIONAMENTO ESERCIZIO**_
+L'esercizio è molto semplicemente una chat tra client e server.
+# _**FUNZIONAMENTO LATO CLIENT**_
 
-# _**FUNZIONAMENTO CLIENT**_
-
-# _**FUNZIONAMENTO SERVER**_
+# _**FUNZIONAMENTO LATO SERVER**_
 
 # _**MODIFICHE EFFETTUATE PER L' ESERCIZIO**_
-Per realizzare l'esercizio 1 consegnatoci dal prof. Palitto ho, innanzitutto, modificato il file _**SendUserInputToServer.java**_ inserendo un _**System.out.println()**_ che chiede di inserire l'username di colui che vuole accedere alla chat UDP. Dopodichè nel ciclo _do_ ho modificato il codice inserendo una _**System.out.println()**_ dove chiedo l'username. Una volta che l'utente inserisce l'username lo salvo in una variabile con il comando **_Scanner_**. Infine faccio scrivere all'utente il messaggio da tastiera e attraverso una **_System.out.println()_** visualizzo l'username dell'utente affiancato dal messaggio precedentemente scritto.
+Per realizzare l'esercizio consegnatoci dal prof. Palitto ho, innanzitutto, modificato il file _**SendUserInputToServer.java**_ inserendo un _**System.out.println()**_ che chiede di inserire l'username di colui che vuole accedere alla chat UDP. Dopodichè nel ciclo _do_ ho modificato il codice inserendo una _**System.out.println()**_ dove chiedo l'username. Una volta che l'utente inserisce l'username lo salvo in una variabile con il comando **_Scanner_**. Infine faccio scrivere all'utente il messaggio da tastiera e attraverso una **_System.out.println()_** visualizzo l'username dell'utente affiancato dal messaggio precedentemente scritto.
 
 
 Per fare in modo che si visualizzino gli ultimi 10 messaggi inviati dai vari utenti in una chat, ho creato una _linkedList_ che li salva:
@@ -20,6 +20,3 @@ Dopodichè ho aggiunto un ciclo _**for**_ che permette di mandare, a ogni client
         }
 
 Nel caso in cui lo stesso client invia un nuovo messaggio e la **_LinkedList_** contiene già 10 messaggi, viene **_eliminato_** il _primo_ inviato e viene **_inserito_** _l'ultimo_ inserito.
-
-***
-
