@@ -28,6 +28,10 @@ Per realizzare l'esercizio consegnatoci dal prof. Palitto ho, innanzitutto, modi
 
 Qui sopra vi è la riga di codice che serve a visualizzare su schermo il messaggio scritto, dove _tastiera.nextLine()_ è il messaggio che l'utente scrive da tastiera.
 
+
+***
+
+
 Per fare in modo che si visualizzino gli ultimi **10** **messaggi** inviati dai vari utenti in una chat, ho creato una _linkedList_ che li _salva_:
 
 `LinkedList<String> linkedList = new LinkedList<String>();`
