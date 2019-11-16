@@ -1,7 +1,6 @@
 # _**FUNZIONAMENTO ESERCIZIO**_
 L'esercizio è molto semplicemente una chat tra client e server.
 
-
 # _**FUNZIONAMENTO LATO CLIENT**_
 Nel lato _Client_ abbiamo 3 classi:
 * _ChatUDPClient_, 
@@ -13,6 +12,7 @@ La classe _ChatUDPClient_ crea un **thread** per salvare i messaggi da inviare e
 La classe _ReceiveFromServerAndPrint_ crea un **DatagramSocket** che ha la funzione di ricevere i pacchetti inviati dal _Server_, e rimane in ascolto finchè non si "_ferma_" il _**main**_ (_ChatUDPClient_). 
 
 Infine la classe _SendUserInputToServer_, serve per _leggere_ il messaggio che l'utente vuole inviare. Costruisce un **DatagramPacket**, specifica la _**porta**_ e l'**_indirizzo_** del _Server_ e viene salvato in un **Buffer**. Infine invia il pacchetto completo al _Server_.
+
 # _**FUNZIONAMENTO LATO SERVER**_
 
 # _**MODIFICHE EFFETTUATE PER L' ESERCIZIO**_
