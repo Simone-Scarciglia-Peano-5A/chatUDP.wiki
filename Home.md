@@ -1,6 +1,7 @@
 # _**FUNZIONAMENTO ESERCIZIO**_
 L'esercizio è molto semplicemente una chat tra client e server.
 
+
 # _**FUNZIONAMENTO LATO CLIENT**_
 Nel lato _Client_ abbiamo 3 classi:
 * _ChatUDPClient_, 
