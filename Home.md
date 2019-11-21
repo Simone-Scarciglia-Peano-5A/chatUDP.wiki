@@ -51,12 +51,8 @@ Nel caso in cui lo stesso client invia un nuovo messaggio e la **_LinkedList_** 
 
 ## INTERFACCIA GRAFICA
 
-Come ultima modifica, ho creato, aiutandomi con un _JFrame_ _Form_, l'interfaccia grafica che l'utente **visualizzerà** sullo schermo e gli darà la **capacità di inserire** in un campo "__Username__" il proprio username, e il proprio messaggio da inviare attraverso un campo "_Messaggio_".
+Come ultima modifica ho creato, aiutandomi con un _JFrame_ _Form_, l'interfaccia grafica che l'utente **visualizzerà** sullo schermo e gli darà la **capacità di inserire** in un campo "__Username__" il proprio username, e il proprio messaggio da inviare attraverso un campo "_Messaggio_".
 
-Dopo aver creato la classe **Interfaccia Grafica**, ho implementato tutti i metodi necessari per la realizzazione di quest'ultima. Come ad esempio:
 
-`import javax.swing.JLabel;`
-`import javax.swing.JFrame;`
-`import javax.swing.JPanel;`
 
 ***
