@@ -55,8 +55,8 @@ Come ultima modifica, ho creato, aiutandomi con un _JFrame_ _Form_, l'interfacci
 
 Dopo aver creato la classe **Interfaccia Grafica**, ho implementato tutti i metodi necessari per la realizzazione di quest'ultima. Come ad esempio:
 
-`import javax.swing.JLabel;
- import javax.swing.JFrame;
- import javax.swing.JPanel;`
+`import javax.swing.JLabel;`
+`import javax.swing.JFrame;`
+`import javax.swing.JPanel;`
 
 ***
