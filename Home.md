@@ -48,4 +48,6 @@ Dopodichè ho aggiunto un ciclo _**for**_ che permette di mandare, a ogni client
 
 Nel caso in cui lo stesso client invia un nuovo messaggio e la **_LinkedList_** contiene _già_ 10 messaggi, viene **_eliminato_** il _primo_ inviato e viene **_inserito_** _l'ultimo_ inserito.
 
-Come ultima modifica, ho creato, attraverso un _JFrame_ _Form_, l'interfaccia grafica che l'utente **visualizzerà** sullo schermo e gli darà la **capacità di inserire** in un campo "__Username__" il proprio username, e il proprio messaggio da inviare attraverso un campo "_Messaggio_"
+Come ultima modifica, ho creato, attraverso un _JFrame_ _Form_, l'interfaccia grafica che l'utente **visualizzerà** sullo schermo e gli darà la **capacità di inserire** in un campo "__Username__" il proprio username, e il proprio messaggio da inviare attraverso un campo "_Messaggio_".
+
+***
