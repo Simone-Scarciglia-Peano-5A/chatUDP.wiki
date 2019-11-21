@@ -1,15 +1,18 @@
 # _**FUNZIONAMENTO ESERCIZIO**_
-L'esercizio simula una chat tra vari _client_ e un _server_.
+L'esercizio simula una chat tra vari _client_ e un _server_ utilizzando, come **WhatsApp**, un' interfaccia grafica****.
 
 # _**FUNZIONAMENTO LATO CLIENT**_
-Nel lato _Client_ abbiamo **3** classi:
+Nel lato _Client_ abbiamo **4** classi:
 * _ChatUDPClient_, 
+* _InterfacciaGrafica_,
 * _ReceiveFromServerAndPrint_,
-*  _SendUserInputToServer_.
+* _SendUserInputToServer_.
 
 La classe _ChatUDPClient_ crea un **thread** per salvare i messaggi da inviare e ricevere. 
 
 La classe _ReceiveFromServerAndPrint_ crea un **DatagramSocket** che ha la funzione di ricevere i pacchetti inviati dal _Server_, e rimane in ascolto finchè non si "_ferma_" il _**main**_ (_ChatUDPClient_). 
+
+La classe _InterfacciaGrafica_, molto semplicemente, crea l'interfaccia grafica che l'utente vedrà a schermo.
 
 Infine la classe _SendUserInputToServer_, serve per _leggere_ il messaggio che l'utente vuole inviare. Costruisce un **DatagramPacket**, specifica la _**porta**_ e l'**_indirizzo_** del _Server_ e viene salvato in un **Buffer**. Infine invia il pacchetto completo al _Server_.
 
