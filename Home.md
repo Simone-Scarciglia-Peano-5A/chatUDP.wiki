@@ -1,5 +1,5 @@
 # _**FUNZIONAMENTO ESERCIZIO**_
-L'esercizio simula una chat tra vari _client_ e un _server_ utilizzando, come **WhatsApp**, un' interfaccia grafica****.
+L'esercizio **simula una chat** tra vari _client_ e un _server_ utilizzando, come **WhatsApp**, un' interfaccia grafica****.
 
 # _**FUNZIONAMENTO LATO CLIENT**_
 Nel lato _Client_ abbiamo **4** classi:
