@@ -12,7 +12,7 @@ Nel lato **_client_** si crea il socket attraverso il codice riportato qui sotto
 
 Mentre nel lato **_server_**:
 
-`DatagramSocket datagramSocket = new DatagramSocket(porta);`
+`DatagramSocket datagramSocket = new DatagramSocket(portaDelServer);`
 
 Il protocollo _**UDP**_ e un protocollo molto "_semplice_" perché non sono inviate conferme e non vi è uno scambio di dati per instaurare e chiudere le sessioni (cosa che avviene nel protocollo **TCP**), e, inoltre, il protocollo _**UDP**_ permette, all'applicazione che lo utilizza, di inviare dati in _broadcast_.
 
@@ -40,8 +40,8 @@ La classe _ServerUDPEcho_, molto semplicemente, avvia la connessione del **Serve
 
 Infine la classe _UDPEcho_ permette di **ricevere** ed **inviare** i messaggi tramite un _DatagramSocket_ e un _DatagramPacket_.
 
-## _**MODIFICHE EFFETTUATE PER L' ESERCIZIO**_
-Per realizzare l'esercizio consegnatoci dal prof. Palitto ho, innanzitutto, modificato, nel Client, la classe _**SendUserInputToServer.java**_ inserendo un _**System.out.println()**_ che chiede di inserire l'username di colui che vuole accedere alla chat UDP. 
+# _**MODIFICHE EFFETTUATE PER L' ESERCIZIO**_
+Per realizzare l'esercizio consegnatoci dal prof. Palitto ho, innanzitutto modificato, nel Client, la classe _**SendUserInputToServer.java**_ inserendo un _**System.out.println()**_ che chiede di inserire l'username di colui che vuole accedere alla chat UDP. 
 
 Dopodichè nel ciclo _do_ ho modificato il codice inserendo una _**System.out.println()**_ dove chiedo l'username. Una volta che l'utente inserisce l'username lo salvo in una variabile con il comando **_Scanner_**.
 
