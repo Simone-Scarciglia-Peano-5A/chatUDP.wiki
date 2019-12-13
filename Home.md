@@ -16,6 +16,14 @@ Mentre nel lato **_server_**:
 
 Il **protocollo** _**UDP**_ e un protocollo molto "_semplice_" perché non sono inviate _conferme_ e non vi è uno scambio di dati per instaurare e chiudere le sessioni (cosa che avviene nel protocollo **TCP**), e, inoltre, il protocollo _**UDP**_ permette, all'applicazione che lo utilizza, di inviare dati in _broadcast_.
 
+Attraverso il protocollo UDP, per inviare un messaggio si utilizza:
+
+`Socket.send(...);`
+
+Invece per mettersi in ascolto si utilizza:
+
+`Socket.receive(...);`
+
 # _**FUNZIONAMENTO LATO CLIENT**_
 Nel lato _Client_ abbiamo **4** classi:
 * _ChatUDPClient_, 
