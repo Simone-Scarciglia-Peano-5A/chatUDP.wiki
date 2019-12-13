@@ -1,5 +1,5 @@
 # _**FUNZIONAMENTO ESERCIZIO**_
-L'esercizio **simula una chat** tra vari _client_ e un _server_ utilizzando, come **WhatsApp**, un' _interfaccia grafica_ semplificando il tutto.
+L'esercizio **simula una chat** tra vari _client_ e un _server_ utilizzando, come la piattaforma di messaggistica **WhatsApp**, un' _interfaccia grafica_ semplificando il tutto.
 
 # _**TEORIA DEL PROTOCOLLO UDP**_
 Il **protocollo** _**UDP**_ (**User Datagram Protocol**) è un protocollo di trasporto non orientato alla connessione e viene utilizzato quando i dati inviati non necessitano di una particolare conferma. 
