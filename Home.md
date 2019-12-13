@@ -2,9 +2,9 @@
 L'esercizio **simula una chat** tra vari _client_ e un _server_ utilizzando, come **WhatsApp**, un' _interfaccia grafica_ semplificando il tutto.
 
 # _**TEORIA DEL PROTOCOLLO UDP**_
-Il protocollo _**UDP**_ (**User Datagram Protocol**) è un protocollo di trasporto non orientato alla connessione e viene utilizzato quando i dati inviati non necessitano di una particolare conferma. 
+Il **protocollo** _**UDP**_ (**User Datagram Protocol**) è un protocollo di trasporto non orientato alla connessione e viene utilizzato quando i dati inviati non necessitano di una particolare conferma. 
 
-Con il protocollo **_UDP_** vengono implementati i _socket_, che sono un canale di comunicazione che permette di **inviare** e **ricevere** dati tra _due o più host_ tramite un **indirizzo IP** e una **porta**.
+Con il **protocollo** **_UDP_** vengono implementati i _socket_, che sono un canale di comunicazione che permette di **inviare** e **ricevere** dati tra _due o più host_ tramite un **indirizzo IP** e una **porta**.
 
 Nel lato **_client_** si crea il socket attraverso il codice riportato qui sotto:
 
@@ -12,9 +12,9 @@ Nel lato **_client_** si crea il socket attraverso il codice riportato qui sotto
 
 Mentre nel lato **_server_**:
 
-`DatagramSocket datagramSocket = new DatagramSocket(portaDelServer);`
+`DatagramSocket datagramSocket = new DatagramSocket(_portaDelServer_);`
 
-Il protocollo _**UDP**_ e un protocollo molto "_semplice_" perché non sono inviate conferme e non vi è uno scambio di dati per instaurare e chiudere le sessioni (cosa che avviene nel protocollo **TCP**), e, inoltre, il protocollo _**UDP**_ permette, all'applicazione che lo utilizza, di inviare dati in _broadcast_.
+Il **protocollo** _**UDP**_ e un protocollo molto "_semplice_" perché non sono inviate _conferme_ e non vi è uno scambio di dati per instaurare e chiudere le sessioni (cosa che avviene nel protocollo **TCP**), e, inoltre, il protocollo _**UDP**_ permette, all'applicazione che lo utilizza, di inviare dati in _broadcast_.
 
 # _**FUNZIONAMENTO LATO CLIENT**_
 Nel lato _Client_ abbiamo **4** classi:
