@@ -1,6 +1,21 @@
 # _**FUNZIONAMENTO ESERCIZIO**_
 L'esercizio **simula una chat** tra vari _client_ e un _server_ utilizzando, come **WhatsApp**, un' _interfaccia grafica_ semplificando il tutto.
 
+# _**TEORIA DEL PROTOCOLLO UDP**_
+Il protocollo _**UDP**_ (**User Datagram Protocol**) è un protocollo di trasporto non orientato alla connessione e viene utilizzato quando i dati inviati non necessitano di una particolare conferma. 
+
+Con il protocollo **_UDP_** vengono implementati i _socket_, che sono un canale di comunicazione che permette di **inviare** e **ricevere** dati tra _due o più host_ tramite un **indirizzo IP** e una **porta**.
+
+Nel lato **_client_** si crea il socket attraverso il codice riportato qui sotto:
+
+`DatagramSocket datagramSocket = new DatagramSocket();`
+
+Mentre nel lato **_server_**:
+
+`DatagramSocket datagramSocket = new DatagramSocket(porta);`
+
+Il protocollo _**UDP**_ e un protocollo molto "_semplice_" perché non sono inviate conferme e non vi è uno scambio di dati per instaurare e chiudere le sessioni (cosa che avviene nel protocollo **TCP**), e, inoltre, il protocollo _**UDP**_ permette, all'applicazione che lo utilizza, di inviare dati in _broadcast_.
+
 # _**FUNZIONAMENTO LATO CLIENT**_
 Nel lato _Client_ abbiamo **4** classi:
 * _ChatUDPClient_, 
@@ -26,7 +41,11 @@ La classe _ServerUDPEcho_, molto semplicemente, avvia la connessione del **Serve
 Infine la classe _UDPEcho_ permette di **ricevere** ed **inviare** i messaggi tramite un _DatagramSocket_ e un _DatagramPacket_.
 
 ## _**MODIFICHE EFFETTUATE PER L' ESERCIZIO**_
-Per realizzare l'esercizio consegnatoci dal prof. Palitto ho, innanzitutto, modificato, nel Client, la classe _**SendUserInputToServer.java**_ inserendo un _**System.out.println()**_ che chiede di inserire l'username di colui che vuole accedere alla chat UDP. Dopodichè nel ciclo _do_ ho modificato il codice inserendo una _**System.out.println()**_ dove chiedo l'username. Una volta che l'utente inserisce l'username lo salvo in una variabile con il comando **_Scanner_**. Infine faccio scrivere all'utente il messaggio da tastiera e attraverso un codice visualizzo l'username dell'utente affiancato dal messaggio precedentemente scritto.
+Per realizzare l'esercizio consegnatoci dal prof. Palitto ho, innanzitutto, modificato, nel Client, la classe _**SendUserInputToServer.java**_ inserendo un _**System.out.println()**_ che chiede di inserire l'username di colui che vuole accedere alla chat UDP. 
+
+Dopodichè nel ciclo _do_ ho modificato il codice inserendo una _**System.out.println()**_ dove chiedo l'username. Una volta che l'utente inserisce l'username lo salvo in una variabile con il comando **_Scanner_**.
+
+Infine faccio scrivere all'utente il messaggio da tastiera e attraverso un codice visualizzo l'username dell'utente affiancato dal messaggio precedentemente scritto.
 
 `messaggio = username + ": " + tastiera.nextLine();`
 
